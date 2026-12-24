@@ -12,3 +12,13 @@
 - 体験版は動作確認用です
 - 正式版の購入・連絡・決済は、販売ページ上でお願いします
 - 部品リストはzip内の「部品リスト.html」をご覧ください
+
+## zipの中身
+
+- DataCounterTrial_v2.2.8/
+  - README.md
+  - はじめにお読みください.txt
+  - ブレッドボード配線図例.png
+  - 部品リスト.html
+  - DataCounterTrial/（体験版本体）
+  - picow/（Pico W用ファイル）
