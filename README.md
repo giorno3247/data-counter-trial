@@ -15,10 +15,10 @@
 
 ## zipの中身
 
+- 部品リスト.html
 - DataCounterTrial_v2.2.8/
   - README.md
   - はじめにお読みください.txt
   - ブレッドボード配線図例.png
-  - 部品リスト.html
   - DataCounterTrial/（体験版本体）
   - picow/（Pico W用ファイル）
