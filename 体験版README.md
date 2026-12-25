@@ -46,6 +46,7 @@ DataCounter/           # サーバー本体（製品版）
 README.md              # このファイル
 はじめにお読みください.txt
 ブレッドボード配線図例.png  # 配線図
+部品リスト.html        # 必要な電子工作部材の購入先リンク集
 
 picow/
 ├── boot.py             # Pico W メインプログラム
